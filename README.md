@@ -6,9 +6,9 @@
 </p>
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/gabriel-dos-santos-figueiredo/"><img src="https://img.shields.io/badge/LinkedIn-0B0B0B?style=for-the-badge&logo=linkedin&logoColor=FF4A55" alt="LinkedIn"/></a>
-  <a href="mailto:gabriel.fig297@gmail.com"><img src="https://img.shields.io/badge/E--mail_profissional-0B0B0B?style=for-the-badge&logo=gmail&logoColor=FF4A55" alt="E-mail profissional"/></a>
-  <a href="mailto:gabriel.sfigueiredo@sptech.school"><img src="https://img.shields.io/badge/E--mail_SPTech-0B0B0B?style=for-the-badge&logo=maildotru&logoColor=FF4A55" alt="E-mail institucional"/></a>
+  <a href="https://www.linkedin.com/in/gabriel-dos-santos-figueiredo/"><img src="assets/badge-linkedin.svg" alt="LinkedIn"/></a>
+  <a href="mailto:gabriel.fig297@gmail.com"><img src="assets/badge-email.svg" alt="E-mail profissional"/></a>
+  <a href="mailto:gabriel.sfigueiredo@sptech.school"><img src="assets/badge-sptech.svg" alt="E-mail institucional"/></a>
 </p>
 
 ## Sobre mim
