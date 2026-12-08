@@ -17,10 +17,8 @@
 - 💻 Foco em desenvolvimento web full stack: páginas em HTML, CSS e JavaScript, API em [Node.js com Express](https://github.com/figuegab/MYMUSIC) e banco MySQL
 - 🗄️ Modelo o banco antes de escrever a API: do diagrama no MySQL Workbench ao script SQL rodando em uma VM Linux
 - 🐘 Também já construí um [sistema completo em PHP](https://github.com/figuegab/Projeto-Zenet), com login, perfis e CRUD
-- 🤝 Experiência com projeto em grupo usando sprints, backlog e documentação, no [BeeAware](https://github.com/figuegab/BeeAware)
 - 🌿 Projeto em grupo mais recente: [Luminou6](https://github.com/Grupo-6-turma-A/luminou6), monitoramento de luminosidade com Arduino para cultivo de baunilha, com gráficos e alertas em tempo real
 - 🛠️ Antes da programação, fui assistente técnico: diagnóstico, suporte ao cliente e controle de inventário
-- 📜 Formado pela [Plataforma PROA](https://www.proa.org.br/) e pelo Hayah Move
 - 📫 Aberto a oportunidades de estágio em desenvolvimento. Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/gabriel-dos-santos-figueiredo/)
 
 ---
