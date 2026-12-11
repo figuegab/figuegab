@@ -100,8 +100,4 @@
 
 <br>
 
-<div align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=figuegab&theme=github_dark" alt="Resumo do perfil: contribuições, repositórios públicos e tempo de GitHub"/>
-</div>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4A55,100:0B0B0B&height=100&section=footer" alt=""/>
