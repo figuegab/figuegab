@@ -19,7 +19,7 @@
 - 🐘 Também já construí um [sistema completo em PHP](https://github.com/figuegab/Projeto-Zenet), com login, perfis e CRUD
 - 🌿 Projeto em grupo mais recente: [Luminou6](https://github.com/Grupo-6-turma-A/luminou6), monitoramento de luminosidade com Arduino para cultivo de baunilha, com gráficos e alertas em tempo real
 - 🛠️ Antes da programação, fui assistente técnico: diagnóstico, suporte ao cliente e controle de inventário
-- 📫 Aberto a oportunidades de estágio em desenvolvimento. Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/gabriel-dos-santos-figueiredo/)
+- 📫 Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/gabriel-dos-santos-figueiredo/)
 
 ---
 
